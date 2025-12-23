@@ -15,10 +15,13 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.interactions.Actions;
 import org.testng.annotations.Test;
 
+import com.aventstack.extentreports.Status;
+
 import BaseClassUtility.BaseClass;
 import GenericUtility.ExcelFileUtility;
 import GenericUtility.JavaUtility;
 import GenericUtility.PropertyFileUtility;
+import GenericUtility.UtilityObjectClass;
 import GenericUtility.WebDriverUtility;
 import POMUtility.ContactInfoPomPage;
 import POMUtility.ContactPomPage;
@@ -32,11 +35,13 @@ public class CreateContactWithSupportDateTest extends BaseClass {
 	public void createConwithSupportDateTest() throws InterruptedException, IOException {
 
 		// Instance
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		JavaUtility jutil = new JavaUtility();
 		ExcelFileUtility exeutil = new ExcelFileUtility();
 		WebDriverUtility wutil = new WebDriverUtility();
 
 		// Create RandomUtility object
+		UtilityObjectClass.getStest().log(Status.INFO,"RandomUtility object is created");
 		int randomint = jutil.getRandomNumber();
 
 		// Create object of ExcelUtility to fetch data from excel
@@ -47,25 +52,30 @@ public class CreateContactWithSupportDateTest extends BaseClass {
 		HomePomPage home = new HomePomPage(driver);
 
 //		Click on the contact tab
+		UtilityObjectClass.getStest().log(Status.INFO,"Identify contact tab and Click on it");
 		home.getCont_tab();
 		// driver.findElement(By.linkText("Contacts")).click();
 
 //		Click on the Contact + icon
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		ContactPomPage con = new ContactPomPage(driver);
 		con.getPluseicon();
 
 		// driver.findElement(By.xpath("//img[@title='Create Contact...']")).click();
 
 //		"Fill Name in lastName field and
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		CreateContactPomPage crtcon = new CreateContactPomPage(driver);
 		crtcon.getLastname(cont);
 		// driver.findElement(By.name("lastname")).sendKeys(cont);
 
 		// Generate todays date
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		String startdate = jutil.fetchTodaysDate();
 		System.out.println(startdate);
 
 		// Identify Start date TF and pass the date
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		crtcon.getStart_date(startdate);
 		// startdateTF.clear();
 		// startdateTF.sendKeys(startdate);
@@ -86,6 +96,7 @@ public class CreateContactWithSupportDateTest extends BaseClass {
 		// driver.findElement(By.xpath("//input[@value=' Save ']")).click();
 
 //	  Validate Contact name added successfully 
+		UtilityObjectClass.getStest().log(Status.INFO,"Instance is created");
 		ContactInfoPomPage coninfo = new ContactInfoPomPage(driver);
 
 		String cotname = coninfo.getVerifyLastname();
@@ -97,6 +108,7 @@ public class CreateContactWithSupportDateTest extends BaseClass {
 		}
 
 //	  Validate organization StartSupportdate
+		UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 		String vstartdate = coninfo.getverifyStart_Date();
 
 		if (vstartdate.contains(startdate)) {
@@ -106,6 +118,7 @@ public class CreateContactWithSupportDateTest extends BaseClass {
 		}
 
 //	  Validate organization Endsupportdate
+		UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert
 		String venddate = coninfo.getverifyEnd_Date();
 
 		if (venddate.contains(enddate)) {

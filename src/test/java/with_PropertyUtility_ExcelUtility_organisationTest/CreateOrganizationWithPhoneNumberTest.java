@@ -13,10 +13,13 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.interactions.Actions;
 import org.testng.annotations.Test;
 
+import com.aventstack.extentreports.Status;
+
 import BaseClassUtility.BaseClass;
 import GenericUtility.ExcelFileUtility;
 import GenericUtility.JavaUtility;
 import GenericUtility.PropertyFileUtility;
+import GenericUtility.UtilityObjectClass;
 import GenericUtility.WebDriverUtility;
 import POMUtility.CreateOrgPomPage;
 import POMUtility.HomePomPage;
@@ -29,13 +32,16 @@ public class CreateOrganizationWithPhoneNumberTest extends BaseClass{
 	@Test
 	public void createOrgWithPhoneNumberTest() throws InterruptedException, IOException {
 
-		//Instance 
+		//Instance
+		
+		UtilityObjectClass.getStest().log(Status.INFO,"Instance is created");
 		JavaUtility jutil = new JavaUtility();
 		ExcelFileUtility exeutil = new ExcelFileUtility();
 		WebDriverUtility wutil = new WebDriverUtility();
 		
 		
 		// Create RandomUtility object and call Random method
+		UtilityObjectClass.getStest().log(Status.INFO,"RandomUtility object is created");
 		int randomint = jutil.getRandomNumber();
 
 		// Create object of ExcelUtility to fetch data from excel
@@ -47,31 +53,37 @@ public class CreateOrganizationWithPhoneNumberTest extends BaseClass{
         HomePomPage home=new HomePomPage(driver);
 
 //		Click on the organization tab
+        UtilityObjectClass.getStest().log(Status.INFO,"Identify organization tab and Click on it ");
 		home.getOrg_tab();
 		//driver.findElement(By.linkText("Organizations")).click();
 
 //		Click on the Organization + icon
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		OrgPomPage org=new OrgPomPage(driver);
 		org.getPluseicon();
 		
 		//driver.findElement(By.xpath("//img[@title='Create Organization...']")).click();
 
 //		"In Organization Information tab Enter Organization Name and click on save button
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		CreateOrgPomPage crtorg=new CreateOrgPomPage(driver);
 		crtorg.getOrgname(orgname);
 		//driver.findElement(By.name("accountname")).sendKeys(orgname);
 
 		// Idenfity the PhoneNumber field and pass the number
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		crtorg.getPhno(phonenumber);
 		//driver.findElement(By.id("phone")).sendKeys(phonenumber);
 
 		Thread.sleep(3000);
 
 //		click on save button
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		crtorg.getsavebutton();
 		//driver.findElement(By.xpath("//input[@value=\"  Save  \"]")).click();
 
 //		Validate organization name
+		UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 		OrgInfoPomPage orginfo=new OrgInfoPomPage(driver);
 		String vname = orginfo.getVerify_orginfo();
 				//driver.findElement(By.xpath("//span[contains(text(),'Organization Information')]"));
@@ -83,6 +95,7 @@ public class CreateOrganizationWithPhoneNumberTest extends BaseClass{
 		}
 
 //		Validate phonenumber
+		UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 		String vphone = orginfo.getVerify_orgphone();
 				//driver.findElement(By.id("mouseArea_Phone"));
 
@@ -92,6 +105,7 @@ public class CreateOrganizationWithPhoneNumberTest extends BaseClass{
 			System.out.println("org not added sucessfully with phoneno test failed");
 		}
 //		Click on  organization tab
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		home.getOrg_tab();
 		//driver.findElement(By.linkText("Organizations")).click();
 

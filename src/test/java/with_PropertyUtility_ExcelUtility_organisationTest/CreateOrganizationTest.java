@@ -13,10 +13,13 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.interactions.Actions;
 import org.testng.annotations.Test;
 
+import com.aventstack.extentreports.Status;
+
 import BaseClassUtility.BaseClass;
 import GenericUtility.ExcelFileUtility;
 import GenericUtility.JavaUtility;
 import GenericUtility.PropertyFileUtility;
+import GenericUtility.UtilityObjectClass;
 import GenericUtility.WebDriverUtility;
 import POMUtility.CreateOrgPomPage;
 import POMUtility.HomePomPage;
@@ -30,6 +33,7 @@ public class CreateOrganizationTest extends BaseClass {
 	public void createorgTest() throws InterruptedException, IOException {
 
 		// Instance
+		UtilityObjectClass.getStest().log(Status.INFO,"Instance is created");
 		// file------PropertyFileUtility
 		JavaUtility jutil = new JavaUtility(); // -------Method of java-------------JavaUtility
 		ExcelFileUtility exeutil = new ExcelFileUtility(); // -------Fetching Test Data from Excel
@@ -37,6 +41,7 @@ public class CreateOrganizationTest extends BaseClass {
 		WebDriverUtility wutil = new WebDriverUtility(); // -------Selenium--- WebDriver Methods-------WebDriverUtility
 
 		// Create RandomUtility object
+		UtilityObjectClass.getStest().log(Status.INFO,"RandomUtility object is created");
 		int randomint = jutil.getRandomNumber();
 
 		// Fetch Test Data from the Excel File
@@ -47,20 +52,25 @@ public class CreateOrganizationTest extends BaseClass {
 		HomePomPage home = new HomePomPage(driver);
 
 //			Click on the organization tab using -----HomePomPage Utility
+		UtilityObjectClass.getStest().log(Status.INFO,"Identify organization tab and Click on it ");
 		home.getOrg_tab();
 
 //			Click on the Organization + icon
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		OrgPomPage org = new OrgPomPage(driver);
 		org.getPluseicon();
 
 //			"In Organization Information tab Enter Organization Name and click on save button
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		CreateOrgPomPage crtorg = new CreateOrgPomPage(driver);
 		crtorg.getOrgname(orgname);
 
 //			click on save button
+		UtilityObjectClass.getStest().log(Status.INFO,"");
 		crtorg.getsavebutton();
 
 //			Validate organization
+		UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 		OrgInfoPomPage orginfo = new OrgInfoPomPage(driver);
 		String vname = orginfo.getVerify_orginfo();
 
@@ -71,6 +81,7 @@ public class CreateOrganizationTest extends BaseClass {
 		}
 
 //			Click on  organization tab
+		UtilityObjectClass.getStest().log(Status.INFO,"Identify organization tab and Click on it ");
 		home.getOrg_tab();
 		// driver.findElement(By.linkText("Organizations")).click();
 

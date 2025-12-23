@@ -41,11 +41,11 @@ public class OrgScenariosTest extends BaseClass {
 																// file-----ExcelFileUtility
 
 			// Create RandomUtility object
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"RandomUtility object is created");
 			int randomint = jutil.getRandomNumber();
 
 			// Fetch Test Data from the Excel File
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Identify organization tab and Click on it ");
 			String orgname = exeutil.fetchDataFromExcelFile("organization", 1, 2) + randomint;
 			Reporter.log(orgname,true);
 
@@ -127,7 +127,7 @@ public class OrgScenariosTest extends BaseClass {
 		public void createorgwithIndustryAndTypeTest() throws InterruptedException, IOException {
 
 			// Instance
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Instance is created");
 			JavaUtility jutil = new JavaUtility();
 			ExcelFileUtility exeutil = new ExcelFileUtility();
 			WebDriverUtility wutil = new WebDriverUtility();
@@ -135,7 +135,7 @@ public class OrgScenariosTest extends BaseClass {
 			// Fetch Data form Property file Utility Create object for it
 
 			// Create RandomUtility object
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Create RandomUtility object");
 			int randomint = jutil.getRandomNumber();
 
 			// Create object of ExcelUtility to fetch data from excel
@@ -148,7 +148,7 @@ public class OrgScenariosTest extends BaseClass {
 			HomePomPage home = new HomePomPage(driver);
 
 			// using assertion validate HeadHomePage
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.PASS,"validate HeadHomePage using SoftAssert ");
 			SoftAssert sf = new SoftAssert();
 			sf.assertEquals(home.getHome_Header(), "Home");
 
@@ -162,12 +162,12 @@ public class OrgScenariosTest extends BaseClass {
 //			driver.findElement(By.id("submitButton")).click();
 
 //			Click on the organization tab
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Identify organization tab and Click on it ");
 			home.getOrg_tab();
 			// driver.findElement(By.linkText("Organizations")).click();
 
 //			Click on the Organization + icon
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Identify plusicon and Click on it ");
 			OrgPomPage org = new OrgPomPage(driver);
 			org.getPluseicon();
 			// driver.findElement(By.xpath("//img[@title='Create
@@ -181,30 +181,30 @@ public class OrgScenariosTest extends BaseClass {
 
 			// Identify the Industry dropdown field and select the value by using select
 			// class value method
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Identify ORG TF and Enter org name");
 			WebElement industryDD = crtorg.getIndustryDD(industry);
 			wutil.selectByValue(industryDD, industry);
 
 			// Identify the Type drop down field select the value by using select class
 			// Index method
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO," identify Type DD and select the value");
 			WebElement typeDD = crtorg.getTypeDD(type);
 			wutil.selectByValue(typeDD, type);
 
 //			click on save button
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Identify save button and Click on it");
 			crtorg.getsavebutton();
 			// driver.findElement(By.xpath("//input[@value=\" Save \"]")).click();
 
 //			Validate organization info name
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO," validate ORG info name");
 			OrgInfoPomPage orginfo = new OrgInfoPomPage(driver);
 			String vname = orginfo.getVerify_orginfo();
 			// driver.findElement(By.xpath("//span[contains(text(),'Organization
 			// Information')]"));
 
 			// using Hard Assert
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using hard assert");
 			Assert.assertTrue(vname.contains(orgname), "Validate orgn name is failed");
 
 //			if (vname.contains(orgname)) {
@@ -214,12 +214,12 @@ public class OrgScenariosTest extends BaseClass {
 //			}
 
 			// Validate Industry
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"identify Industry DD and select ");
 			String vIndustry = orginfo.getVerify_industrydd();
 			// driver.findElement(By.id("dtlview_Industry"));
 
 			// using Hard Assert validate industry
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using hard assert");
 			Assert.assertEquals(vIndustry, industry, "Validate Industry is failed");
 
 //			
@@ -230,15 +230,17 @@ public class OrgScenariosTest extends BaseClass {
 //			}
 
 			// Validate Type
+			UtilityObjectClass.getStest().log(Status.INFO,"identify typed DD and select ");
+			
 			String vtype = orginfo.getVerify_typedd();
 			// driver.findElement(By.id("dtlview_Type"));
 
 			// validate using Assertion
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using hard assert");
 			Assert.assertEquals(vtype, type, "Validate type is failed");
 
 //			Click on  organization tab
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Identify organization tab and Click on it");
 			home.getOrg_tab();
 			// driver.findElement(By.linkText("Organizations")).click();
 
@@ -266,7 +268,7 @@ public class OrgScenariosTest extends BaseClass {
 		public void createOrgWithPhoneNumberTest() throws InterruptedException, IOException {
 
 			// Instance
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Instance is created");
 			PropertyFileUtility putil = new PropertyFileUtility();
 			JavaUtility jutil = new JavaUtility();
 			ExcelFileUtility exeutil = new ExcelFileUtility();
@@ -281,7 +283,7 @@ public class OrgScenariosTest extends BaseClass {
 			;
 
 			// Create RandomUtility object and call Random method
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Create RandomUtility object");
 			int randomint = jutil.getRandomNumber();
 
 			// Create object of ExcelUtility to fetch data from excel
@@ -302,12 +304,12 @@ public class OrgScenariosTest extends BaseClass {
 			wutil.navigateToApplication(driver, url);
 
 			// Using POM Class
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 			SoftAssert sf = new SoftAssert();
 			sf.assertEquals(home.getHome_Header(), "Home");
 
 //			Click on the organization tab
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"Identify organization tab and Click on it ");
 			home.getOrg_tab();
 			// driver.findElement(By.linkText("Organizations")).click();
 
@@ -338,17 +340,18 @@ public class OrgScenariosTest extends BaseClass {
 			// driver.findElement(By.xpath("//input[@value=\" Save \"]")).click();
 
 //			Validate organization name
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 			OrgInfoPomPage orginfo = new OrgInfoPomPage(driver);
 			String vname = orginfo.getVerify_orginfo();
 			// driver.findElement(By.xpath("//span[contains(text(),'Organization
 			// Information')]"));
 
 //			using Hard Assert validate Orgname
-			UtilityObjectClass.getStest().log(Status.INFO,"");
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 			Assert.assertTrue(vname.contains(orgname), "validate orgname test failed");
 
 //			Validate phonenumber
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 			String vphone = orginfo.getVerify_orgphone();
 			// driver.findElement(By.id("mouseArea_Phone"));
 

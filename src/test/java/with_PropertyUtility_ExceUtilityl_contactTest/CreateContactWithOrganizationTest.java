@@ -36,14 +36,14 @@ public class CreateContactWithOrganizationTest extends BaseClass {
 	public void createContactwithorgTest() throws InterruptedException, IOException {
 
 		// Instance
-		UtilityObjectClass.getStest().log(Status.INFO,"");
+		UtilityObjectClass.getStest().log(Status.INFO,"Instance is created");
 		JavaUtility jutil = new JavaUtility();
 		ExcelFileUtility exeutil = new ExcelFileUtility();
 		WebDriverUtility wutil = new WebDriverUtility();
 
 		
 		// Create RandomUtility object
-		UtilityObjectClass.getStest().log(Status.INFO,"");
+		UtilityObjectClass.getStest().log(Status.INFO,"RandomUtility object is created");
 		int randomint = jutil.getRandomNumber();
 
 		// Fetch Test Data from the Excel File
@@ -80,6 +80,7 @@ public class CreateContactWithOrganizationTest extends BaseClass {
 		// driver.findElement(By.xpath("//input[@value=\" Save \"]")).click();
 
 //		Validate orgnames is added sucessfully
+		UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert
 		OrgInfoPomPage orginfo = new OrgInfoPomPage(driver);
 		String oname = orginfo.getVerify_orginfo();
 		// driver.findElement(By.xpath("//span[contains(text(),'Organization
@@ -140,6 +141,7 @@ public class CreateContactWithOrganizationTest extends BaseClass {
 		// driver.findElement(By.xpath("//input[@value=' Save ']")).click();
 
 		// Validate contact name is added successfully
+		UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert
 		ContactInfoPomPage coninfo = new ContactInfoPomPage(driver);
 
 		String cotname = coninfo.getVerifyLastname();

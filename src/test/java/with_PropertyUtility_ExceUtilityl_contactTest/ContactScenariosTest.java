@@ -11,10 +11,13 @@ import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
+import com.aventstack.extentreports.Status;
+
 import BaseClassUtility.BaseClass;
 import GenericUtility.ExcelFileUtility;
 import GenericUtility.JavaUtility;
 import GenericUtility.PropertyFileUtility;
+import GenericUtility.UtilityObjectClass;
 import GenericUtility.WebDriverUtility;
 import POMUtility.ContactInfoPomPage;
 import POMUtility.ContactPomPage;
@@ -32,6 +35,7 @@ public class ContactScenariosTest extends BaseClass {
 		public void creatConTest() throws InterruptedException, IOException {
 
 			// Instances
+		     UtilityObjectClass.getStest().log(Status.INFO,"Instance is created");
 			JavaUtility jutil = new JavaUtility();
 			ExcelFileUtility exeutil = new ExcelFileUtility();
 			WebDriverUtility wutil = new WebDriverUtility();
@@ -39,6 +43,7 @@ public class ContactScenariosTest extends BaseClass {
 			// Fetch Common Data form Property file Utility Create object for it
 
 			// Create RandomUtility object
+			UtilityObjectClass.getStest().log(Status.INFO,"RandomUtility object is created");
 			int randomint = jutil.getRandomNumber();
 
 			// Fetch TestData from excel by using Excel Utility----Crate an object for Excel
@@ -49,6 +54,7 @@ public class ContactScenariosTest extends BaseClass {
 
 			LoginPompage l = new LoginPompage(driver);
 			HomePomPage home = new HomePomPage(driver);
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 
 			SoftAssert sf = new SoftAssert();
 			sf.assertEquals(home.getHome_Header(), "Home");
@@ -64,22 +70,26 @@ public class ContactScenariosTest extends BaseClass {
 //			driver.findElement(By.id("submitButton")).click();
 
 //		Click on the contact tab
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			home.getCont_tab();
 			// driver.findElement(By.linkText("Contacts")).click();
 
 //		Click on the Contact + icon
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			ContactPomPage con = new ContactPomPage(driver);
 			con.getPluseicon();
 			// driver.findElement(By.xpath("//img[@title='Create
 			// Contact...']")).click();
 
 //		"Fill Name in lastName field and
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			CreateContactPomPage crtcon = new CreateContactPomPage(driver);
 			crtcon.getLastname(conname);
 
 			// driver.findElement(By.name("lastname")).sendKeys(conname);
 
 //		 click on the save button"
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			crtcon.getSavebutton();
 
 			// driver.findElement(By.xpath("//input[@type='submit']")).click();
@@ -93,6 +103,7 @@ public class ContactScenariosTest extends BaseClass {
 			Assert.assertEquals(verifyconname, conname, "Validate contname is failed");
 
 //		Click on  contact tab
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			home.getCont_tab();
 			// driver.findElement(By.linkText("Contacts")).click();
 
@@ -147,11 +158,13 @@ public class ContactScenariosTest extends BaseClass {
 		public void createContactwithorgTest() throws InterruptedException, IOException {
 
 			// Instance
+		UtilityObjectClass.getStest().log(Status.INFO,"Instance is created");
 			JavaUtility jutil = new JavaUtility();
 			ExcelFileUtility exeutil = new ExcelFileUtility();
 			WebDriverUtility wutil = new WebDriverUtility();
 
 			// Create RandomUtility object
+			UtilityObjectClass.getStest().log(Status.INFO,"RandomUtility object is created");
 			int randomint = jutil.getRandomNumber();
 
 			// Fetch Test Data from the Excel File
@@ -164,6 +177,7 @@ public class ContactScenariosTest extends BaseClass {
 //			Open to the browser
 			LoginPompage l = new LoginPompage(driver);
 			HomePomPage home = new HomePomPage(driver);
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 
 			SoftAssert sf = new SoftAssert();
 			sf.assertEquals(home.getHome_Header(), "Home");
@@ -178,37 +192,43 @@ public class ContactScenariosTest extends BaseClass {
 //			driver.findElement(By.id("submitButton")).click();
 
 //			Click on the organization tab
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			home.getOrg_tab();
 			// driver.findElement(By.linkText("Organizations")).click();
 
 //			Click on the Organization + icon
-
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			OrgPomPage org = new OrgPomPage(driver);
 			org.getPluseicon();
 			// driver.findElement(By.xpath("//img[@title='Create
 			// Organization...']")).click();
 
 //			"In Organization Information tab Enter Organization Name and click on save button
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			CreateOrgPomPage crtorg = new CreateOrgPomPage(driver);
 			crtorg.getOrgname(orgname);
 			// driver.findElement(By.name("accountname")).sendKeys(orgname);
 
 //			click on save button
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			crtorg.getsavebutton();
 			// driver.findElement(By.xpath("//input[@value=\" Save \"]")).click();
 
 //			Validate orgnames is added sucessfully
 			OrgInfoPomPage orginfo = new OrgInfoPomPage(driver);
 			String oname = orginfo.getVerify_orginfo();
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			// driver.findElement(By.xpath("//span[contains(text(),'Organization
 			// Information')]"));
 
 			// Using Assertion orgname
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 			Assert.assertTrue(oname.contains(orgname), "Validate orgname is Failed");
 
 			// refresh the webpage
 
 //			Click on the contact tab
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			home.getCont_tab();
 			// driver.findElement(By.linkText("Contacts")).click();
 
@@ -225,6 +245,7 @@ public class ContactScenariosTest extends BaseClass {
 			// driver.findElement(By.name("lastname")).sendKeys(lastname);
 
 //			In organization filed click on the + icon
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			crtcon.getOrgnamepluseicon();
 
 			// driver.findElement(By.xpath("(//img[@src='themes/softed/images/select.gif'])[1]")).click();
@@ -255,9 +276,11 @@ public class ContactScenariosTest extends BaseClass {
 			String cotname = coninfo.getVerifyLastname();
 
 			// using Assertion
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 			Assert.assertEquals(cotname.contains(lastname), true);
 
 //			Click on the contact tab
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			home.getCont_tab();
 
 			// driver.findElement(By.linkText("Contacts")).click();
@@ -304,11 +327,13 @@ public class ContactScenariosTest extends BaseClass {
 		public void createConwithSupportDateTest() throws InterruptedException, IOException {
 
 			// Instance
+		UtilityObjectClass.getStest().log(Status.INFO,"Instance is created");
 			JavaUtility jutil = new JavaUtility();
 			ExcelFileUtility exeutil = new ExcelFileUtility();
 			WebDriverUtility wutil = new WebDriverUtility();
 
 			// Create RandomUtility object
+			UtilityObjectClass.getStest().log(Status.INFO,"RandomUtility object is created");
 			int randomint = jutil.getRandomNumber();
 
 			// Create object of ExcelUtility to fetch data from excel
@@ -330,10 +355,12 @@ public class ContactScenariosTest extends BaseClass {
 //			driver.findElement(By.id("submitButton")).click();
 
 //			Click on the contact tab
+			UtilityObjectClass.getStest().log(Status.INFO,"Identify contact tab and Click on it");
 			home.getCont_tab();
 			// driver.findElement(By.linkText("Contacts")).click();
 
 //			Click on the Contact + icon
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			ContactPomPage con = new ContactPomPage(driver);
 			con.getPluseicon();
 
@@ -341,15 +368,18 @@ public class ContactScenariosTest extends BaseClass {
 			// Contact...']")).click();
 
 //			"Fill Name in lastName field and
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			CreateContactPomPage crtcon = new CreateContactPomPage(driver);
 			crtcon.getLastname(cont);
 			// driver.findElement(By.name("lastname")).sendKeys(cont);
 
 			// Generate todays date
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			String startdate = jutil.fetchTodaysDate();
 			System.out.println(startdate);
 
 			// Identify Start date TF and pass the date
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			crtcon.getStart_date(startdate);
 			// startdateTF.clear();
 			// startdateTF.sendKeys(startdate);
@@ -366,10 +396,12 @@ public class ContactScenariosTest extends BaseClass {
 			Thread.sleep(3000);
 
 //		   click on the save button"
+			UtilityObjectClass.getStest().log(Status.INFO,"");
 			crtcon.getSavebutton();
 			// driver.findElement(By.xpath("//input[@value=' Save ']")).click();
 
 //		  Validate Contact name added successfully 
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 			ContactInfoPomPage coninfo = new ContactInfoPomPage(driver);
 
 			String cotname = coninfo.getVerifyLastname();
@@ -382,6 +414,7 @@ public class ContactScenariosTest extends BaseClass {
 			}
 
 //		  Validate organization StartSupportdate
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 			String vstartdate = coninfo.getverifyStart_Date();
 
 			if (vstartdate.contains(startdate)) {
@@ -391,6 +424,7 @@ public class ContactScenariosTest extends BaseClass {
 			}
 
 //		  Validate organization Endsupportdate
+			UtilityObjectClass.getStest().log(Status.INFO,"validate using soft assert");
 			String venddate = coninfo.getverifyEnd_Date();
 
 			if (venddate.contains(enddate)) {
