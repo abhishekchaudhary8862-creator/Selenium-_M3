@@ -1,0 +1,251 @@
+<html>
+<head>
+<title>TestNG:  Test_1</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test_1</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/0/6</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Dec 19 13:38:30 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>0 seconds (154 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.logout()'><b>logout</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.login()'><b>login</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.logout()'><b>logout</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.launchtheBrowser()'><b>launchtheBrowser</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.logout()'><b>logout</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.login()'><b>login</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.login()'><b>login</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.logout()'><b>logout</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.configParallelExe()'><b>configParallelExe</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.logout()'><b>logout</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.quitTheBrowser()'><b>quitTheBrowser</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.logout()'><b>logout</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.login()'><b>login</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.login()'><b>login</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.closeParallelExe()'><b>closeParallelExe</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.launchtheBrowser()'><b>launchtheBrowser</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.quitTheBrowser()'><b>quitTheBrowser</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.login()'><b>login</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.createConwithSupportDateTest()'><b>createConwithSupportDateTest</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest<br/>
+<a href="#Output-923083575" onClick='toggleBox("Output-923083575", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-923083575" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-923083575">
+createConwithSupportDateTest: Test Execution skipped<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.creatConTest()'><b>creatConTest</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest<br/>
+<a href="#Output-1760219993" onClick='toggleBox("Output-1760219993", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1760219993" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1760219993">
+creatConTest: Test Execution skipped<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest.createContactwithorgTest()'><b>createContactwithorgTest</b><br>Test class: with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest<br/>
+<a href="#Output-172215878" onClick='toggleBox("Output-172215878", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-172215878" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-172215878">
+createContactwithorgTest: Test Execution skipped<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.createorgwithIndustryAndTypeTest()'><b>createorgwithIndustryAndTypeTest</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest<br/>
+<a href="#Output-888611662" onClick='toggleBox("Output-888611662", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-888611662" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-888611662">
+createorgwithIndustryAndTypeTest: Test Execution skipped<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.createOrgWithPhoneNumberTest()'><b>createOrgWithPhoneNumberTest</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest<br/>
+<a href="#Output-980364771" onClick='toggleBox("Output-980364771", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-980364771" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-980364771">
+createOrgWithPhoneNumberTest: Test Execution skipped<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+<tr>
+<td title='with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest.createorgTest()'><b>createorgTest</b><br>Test class: with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest<br/>
+<a href="#Output-141110631" onClick='toggleBox("Output-141110631", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-141110631" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-141110631">
+createorgTest: Test Execution skipped<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482</td></tr>
+</table><p>
+</body>
+</html>

@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="0" failed="0" skipped="12">
+  <reporter-output>
+    <line>
+      <![CDATA[Suiete Execution started -Adv REport configuation]]>
+    </line>
+    <line>
+      <![CDATA[Get Connection with the database]]>
+    </line>
+    <line>
+      <![CDATA[createOrgWithPhoneNumberTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[createorgTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[createorgwithIndustryAndTypeTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[creatConTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[createContactwithorgTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[createConwithSupportDateTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[createOrgWithPhoneNumberTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[createorgTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[createorgwithIndustryAndTypeTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[creatConTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[createContactwithorgTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[createConwithSupportDateTest: Test Execution skipped]]>
+    </line>
+    <line>
+      <![CDATA[Suiete Execution failed -Adv REport configuation]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-19T13:38:30 IST" name="Suite" finished-at="2025-12-19T13:38:31 IST" duration-ms="331">
+    <groups>
+    </groups>
+    <test started-at="2025-12-19T13:38:30 IST" name="Test_1" finished-at="2025-12-19T13:38:30 IST" duration-ms="154">
+      <class name="with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest">
+        <test-method is-config="true" signature="launchtheBrowser(java.lang.String)[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="launchtheBrowser" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchtheBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="creatConTest()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="creatConTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+            <line>
+              <![CDATA[creatConTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- creatConTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createContactwithorgTest()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="createContactwithorgTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+            <line>
+              <![CDATA[createContactwithorgTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createContactwithorgTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createConwithSupportDateTest()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="createConwithSupportDateTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="1" status="SKIP">
+          <reporter-output>
+            <line>
+              <![CDATA[createConwithSupportDateTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createConwithSupportDateTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="quitTheBrowser()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@7eac9008]" started-at="2025-12-19T13:38:30 IST" name="quitTheBrowser" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitTheBrowser -->
+      </class> <!-- with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest -->
+      <class name="with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest">
+        <test-method is-config="true" signature="configParallelExe()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="configParallelExe" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configParallelExe -->
+        <test-method is-config="true" signature="launchtheBrowser(java.lang.String)[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="launchtheBrowser" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchtheBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createOrgWithPhoneNumberTest()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="createOrgWithPhoneNumberTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+            <line>
+              <![CDATA[createOrgWithPhoneNumberTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createOrgWithPhoneNumberTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createorgTest()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="createorgTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+            <line>
+              <![CDATA[createorgTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createorgTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createorgwithIndustryAndTypeTest()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="createorgwithIndustryAndTypeTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+            <line>
+              <![CDATA[createorgwithIndustryAndTypeTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createorgwithIndustryAndTypeTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="quitTheBrowser()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="quitTheBrowser" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitTheBrowser -->
+        <test-method is-config="true" signature="closeParallelExe()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6f03482]" started-at="2025-12-19T13:38:30 IST" name="closeParallelExe" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeParallelExe -->
+      </class> <!-- with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest -->
+    </test> <!-- Test_1 -->
+    <test started-at="2025-12-19T13:38:30 IST" name="Test_2" finished-at="2025-12-19T13:38:31 IST" duration-ms="71">
+      <class name="with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest">
+        <test-method is-config="true" signature="launchtheBrowser(java.lang.String)[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="launchtheBrowser" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchtheBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="creatConTest()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="creatConTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <exception class="java.sql.SQLSyntaxErrorException">
+            <message>
+              <![CDATA[Unknown database 'qsp']]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.sql.SQLSyntaxErrorException: Unknown database 'qsp'
+at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:683)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+at GenericUtility.DataBaseUtility.connectToDatabase(DataBaseUtility.java:31)
+at BaseClassUtility.BaseClass.connectToDataBase(BaseClass.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.sql.SQLSyntaxErrorException -->
+          <reporter-output>
+            <line>
+              <![CDATA[creatConTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- creatConTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createContactwithorgTest()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="createContactwithorgTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <exception class="java.sql.SQLSyntaxErrorException">
+            <message>
+              <![CDATA[Unknown database 'qsp']]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.sql.SQLSyntaxErrorException: Unknown database 'qsp'
+at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:683)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+at GenericUtility.DataBaseUtility.connectToDatabase(DataBaseUtility.java:31)
+at BaseClassUtility.BaseClass.connectToDataBase(BaseClass.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.sql.SQLSyntaxErrorException -->
+          <reporter-output>
+            <line>
+              <![CDATA[createContactwithorgTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createContactwithorgTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createConwithSupportDateTest()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="createConwithSupportDateTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <exception class="java.sql.SQLSyntaxErrorException">
+            <message>
+              <![CDATA[Unknown database 'qsp']]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.sql.SQLSyntaxErrorException: Unknown database 'qsp'
+at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:683)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+at GenericUtility.DataBaseUtility.connectToDatabase(DataBaseUtility.java:31)
+at BaseClassUtility.BaseClass.connectToDataBase(BaseClass.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.sql.SQLSyntaxErrorException -->
+          <reporter-output>
+            <line>
+              <![CDATA[createConwithSupportDateTest: Test Execution skipped]]>
+            </line>
+            <line>
+              <![CDATA[Suiete Execution failed -Adv REport configuation]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createConwithSupportDateTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="quitTheBrowser()[pri:0, instance:with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest@66d18979]" started-at="2025-12-19T13:38:31 IST" name="quitTheBrowser" finished-at="2025-12-19T13:38:31 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitTheBrowser -->
+      </class> <!-- with_PropertyUtility_ExceUtilityl_contactTest.ContactScenariosTest -->
+      <class name="with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest">
+        <test-method is-config="true" signature="connectToDataBase()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="connectToDataBase" finished-at="2025-12-19T13:38:30 IST" duration-ms="473" status="FAIL">
+          <exception class="java.sql.SQLSyntaxErrorException">
+            <message>
+              <![CDATA[Unknown database 'qsp']]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.sql.SQLSyntaxErrorException: Unknown database 'qsp'
+at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:683)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+at GenericUtility.DataBaseUtility.connectToDatabase(DataBaseUtility.java:31)
+at BaseClassUtility.BaseClass.connectToDataBase(BaseClass.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.sql.SQLSyntaxErrorException -->
+          <reporter-output>
+            <line>
+              <![CDATA[Get Connection with the database]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectToDataBase -->
+        <test-method is-config="true" signature="configParallelExe()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="configParallelExe" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configParallelExe -->
+        <test-method is-config="true" signature="launchtheBrowser(java.lang.String)[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="launchtheBrowser" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchtheBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createOrgWithPhoneNumberTest()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="createOrgWithPhoneNumberTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="1" status="SKIP">
+          <exception class="java.sql.SQLSyntaxErrorException">
+            <message>
+              <![CDATA[Unknown database 'qsp']]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.sql.SQLSyntaxErrorException: Unknown database 'qsp'
+at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:683)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+at GenericUtility.DataBaseUtility.connectToDatabase(DataBaseUtility.java:31)
+at BaseClassUtility.BaseClass.connectToDataBase(BaseClass.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.sql.SQLSyntaxErrorException -->
+          <reporter-output>
+            <line>
+              <![CDATA[createOrgWithPhoneNumberTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createOrgWithPhoneNumberTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createorgTest()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="createorgTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <exception class="java.sql.SQLSyntaxErrorException">
+            <message>
+              <![CDATA[Unknown database 'qsp']]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.sql.SQLSyntaxErrorException: Unknown database 'qsp'
+at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:683)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+at GenericUtility.DataBaseUtility.connectToDatabase(DataBaseUtility.java:31)
+at BaseClassUtility.BaseClass.connectToDataBase(BaseClass.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.sql.SQLSyntaxErrorException -->
+          <reporter-output>
+            <line>
+              <![CDATA[createorgTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createorgTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="login()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="login" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="createorgwithIndustryAndTypeTest()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="createorgwithIndustryAndTypeTest" finished-at="2025-12-19T13:38:30 IST" duration-ms="1" status="SKIP">
+          <exception class="java.sql.SQLSyntaxErrorException">
+            <message>
+              <![CDATA[Unknown database 'qsp']]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.sql.SQLSyntaxErrorException: Unknown database 'qsp'
+at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:683)
+at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:230)
+at GenericUtility.DataBaseUtility.connectToDatabase(DataBaseUtility.java:31)
+at BaseClassUtility.BaseClass.connectToDataBase(BaseClass.java:39)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.sql.SQLSyntaxErrorException -->
+          <reporter-output>
+            <line>
+              <![CDATA[createorgwithIndustryAndTypeTest: Test Execution skipped]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createorgwithIndustryAndTypeTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="logout" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="quitTheBrowser()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:30 IST" name="quitTheBrowser" finished-at="2025-12-19T13:38:30 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitTheBrowser -->
+        <test-method is-config="true" signature="closeParallelExe()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:31 IST" name="closeParallelExe" finished-at="2025-12-19T13:38:31 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeParallelExe -->
+        <test-method is-config="true" signature="disconnectWithDatabase()[pri:0, instance:with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest@6913c1fb]" started-at="2025-12-19T13:38:31 IST" name="disconnectWithDatabase" finished-at="2025-12-19T13:38:31 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- disconnectWithDatabase -->
+      </class> <!-- with_PropertyUtility_ExcelUtility_organisationTest.OrgScenariosTest -->
+    </test> <!-- Test_2 -->
+  </suite> <!-- Suite -->
+</testng-results>
